@@ -1,0 +1,1085 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    min-height: 100vh;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.45)),
+        url("imagem9.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+.logo {
+    font-size: 27px;
+    color: #e8b04a;
+    letter-spacing: 2px;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #e8b04a;
+}
+
+.hero-content {
+    max-width: 750px;
+    padding: 120px 8% 100px;
+}
+
+.subtitle {
+    color: #e8b04a;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.description {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #eeeeee;
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #e8b04a;
+    color: #171717;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+.menu {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.menu h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.menu p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* MENU SECTION */
+
+.menu-section {
+    padding: 90px 8%;
+    background-color: #f8f6f1;
+}
+
+.menu-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.menu-heading span {
+    color: #c28b35;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.menu-heading h2 {
+    font-size: 40px;
+    color: #222;
+    margin: 15px 0;
+}
+
+.menu-heading p {
+    color: #777;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.menu-card:hover img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 19px;
+    color: #292929;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 72px;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.card-bottom span {
+    color: #bd8734;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.card-bottom a {
+    text-decoration: none;
+    color: white;
+    background-color: #bd8734;
+    padding: 9px 13px;
+    border-radius: 4px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.card-bottom a:hover {
+    background-color: #292929;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-heading h2 {
+        font-size: 30px;
+    }
+
+    .menu-section {
+        padding: 65px 6%;
+    }
+}
+
+/* SOBRE NÓS - NAVEGAÇÃO */
+
+.about-header {
+    background-color:#666;
+    padding: 20px 7%;
+}
+
+.about-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: #e8b04a;
+    font-size: 25px;
+}
+
+.about-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.about-nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.about-nav a:hover,
+.about-nav a.active {
+    color: #e8b04a;
+}
+
+/* INTRODUÇÃO */
+
+.about-hero {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 10%;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+    ), #29231b;
+    color: white;
+}
+
+.about-hero-content {
+    max-width: 750px;
+}
+
+.about-hero-content span,
+.story-content span,
+.mission-content span {
+    color: #e8b04a;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.about-hero h1 {
+    font-size: 46px;
+    margin: 20px 0;
+}
+
+.about-hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+/* HISTÓRIA */
+
+.about-story,
+.about-mission {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 8%;
+}
+
+.story-image,
+.mission-image {
+    flex: 1;
+}
+
+.story-image img,
+.mission-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.story-content,
+.mission-content {
+    flex: 1;
+}
+
+.story-content h2,
+.mission-content h2 {
+    font-size: 34px;
+    margin: 18px 0;
+    color: #252525;
+}
+
+.story-content p,
+.mission-content p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* FILOSOFIA */
+
+.about-mission {
+    background-color: #f7f4ee;
+}
+
+.mission-points {
+    margin-top: 30px;
+}
+
+.mission-points h3 {
+    color: #292929;
+    margin-bottom: 8px;
+}
+
+.mission-points div {
+    margin-bottom: 22px;
+}
+
+/* CHAMADA FINAL */
+
+.about-final {
+    background-color: #202020;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.about-final h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.about-final p {
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+.about-final a {
+    display: inline-block;
+    background-color: #e8b04a;
+    color: #171717;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.about-final a:hover {
+    background-color: #d39428;
+}
+
+.about-footer {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 22px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+
+    .about-nav {
+        flex-direction: column;
+    }
+
+    .about-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .about-story,
+    .about-mission {
+        flex-direction: column;
+        padding: 60px 7%;
+        gap: 35px;
+    }
+
+    .about-hero h1 {
+        font-size: 36px;
+    }
+
+    .story-image,
+    .mission-image,
+    .story-content,
+    .mission-content {
+        width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .about-hero {
+        min-height: 320px;
+        padding: 45px 7%;
+    }
+
+    .about-hero h1 {
+        font-size: 29px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+
+    .story-content h2,
+    .mission-content h2 {
+        font-size: 27px;
+    }
+
+    .story-image img,
+    .mission-image img {
+        height: 280px;
+    }
+
+    .about-nav ul {
+        gap: 12px;
+        font-size: 14px;
+    }
+}
+
+/* =================================
+   PÁGINA MENU
+================================= */
+
+/* CABEÇALHO */
+
+.menu-header {
+    background-color: #171717;
+    padding: 20px 7%;
+    border-bottom: 1px solid #a77a32;
+}
+
+.menu-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu-logo {
+    color: #e8b04a;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu-nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu-nav a:not(.menu-logo) {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.menu-nav a:hover,
+.menu-nav a.active {
+    color: #e8b04a;
+}
+
+/* APRESENTAÇÃO */
+
+.menu-hero {
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("imagem9.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.menu-hero-content {
+    max-width: 650px;
+}
+
+.menu-hero-content span,
+.menu-section-heading span,
+.food-heading span,
+.menu-order span {
+    color: #d99c32;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.menu-hero h1 {
+    font-size: 50px;
+    margin: 18px 0;
+}
+
+.menu-hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+/* CATEGORIAS */
+
+.menu-categories {
+    padding: 80px 7%;
+    background-color: #fffdf9;
+}
+
+.menu-section-heading,
+.food-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.menu-section-heading h2,
+.food-heading h2 {
+    font-size: 34px;
+    color: #252525;
+    margin: 15px 0;
+}
+
+.menu-section-heading p,
+.food-heading p {
+    color: #777;
+    line-height: 1.7;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.category-card {
+    display: block;
+    overflow: hidden;
+    background-color: white;
+    border: 1px solid #eee5d8;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.category-card img {
+    width: 100%;
+    height: 210px;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.category-card:hover img {
+    transform: scale(1.05);
+}
+
+.category-card-content {
+    padding: 20px;
+}
+
+.category-card h3 {
+    color: #252525;
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.category-card p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.category-card-content span {
+    color: #b47b20;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* LISTAS DE PRATOS */
+
+.menu-food-section {
+    padding: 75px 10%;
+    background-color: #fffdf9;
+    scroll-margin-top: 25px;
+}
+
+.food-section-light {
+    background-color: #f5f1e9;
+}
+
+.food-heading {
+    margin-bottom: 35px;
+}
+
+.food-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.food-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 23px 5px;
+    border-bottom: 1px solid #e4ddd2;
+}
+
+.food-item h3 {
+    color: #292929;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.food-item p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.food-item strong {
+    color: #b47b20;
+    font-size: 17px;
+    white-space: nowrap;
+}
+
+/* ENCOMENDAS */
+
+.menu-order {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 65px 8%;
+    background-color: #202020;
+    color: white;
+}
+
+.menu-order h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.menu-order p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.menu-order a {
+    display: inline-block;
+    padding: 15px 28px;
+    background-color: #e8b04a;
+    color: #171717;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.menu-order a:hover {
+    background-color: #d39428;
+}
+
+/* RODAPÉ */
+
+.menu-footer {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 23px;
+    border-top: 1px solid #a77a32;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 1000px) {
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu-hero h1 {
+        font-size: 42px;
+    }
+
+    .menu-order {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 750px) {
+
+    .menu-nav {
+        flex-direction: column;
+    }
+
+    .menu-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .menu-hero {
+        min-height: 320px;
+        text-align: center;
+        justify-content: center;
+        padding: 50px 7%;
+    }
+
+    .menu-hero h1 {
+        font-size: 36px;
+    }
+
+    .menu-food-section {
+        padding: 60px 7%;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-hero h1 {
+        font-size: 31px;
+    }
+
+    .menu-hero p {
+        font-size: 15px;
+    }
+
+    .menu-section-heading h2,
+    .food-heading h2 {
+        font-size: 27px;
+    }
+
+    .category-card img {
+        height: 230px;
+    }
+
+    .food-item {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .food-item h3 {
+        font-size: 16px;
+    }
+
+    .food-item p {
+        font-size: 13px;
+    }
+
+    .food-item strong {
+        font-size: 15px;
+    }
+
+    .menu-order h2 {
+        font-size: 26px;
+    }
+
+    .menu-nav ul {
+        gap: 12px;
+        font-size: 14px;
+    }
+}
+
+/* CONTACTOS */
+
+.contactos-header {
+    background: #15110c;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contactos-logo {
+    color: #e8b04a;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.contactos-logo span {
+    display: block;
+    text-align: center;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+.contactos-nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.contactos-nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contactos-nav a:hover,
+.contactos-nav a.active {
+    color: #e8b04a;
+}
+
+.contactos-hero {
+    min-height: 330px;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.7)),
+        url("imagem9.jpg") center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.contactos-overlay {
+    max-width: 700px;
+}
+
+.contactos-overlay h1 {
+    color: #e8b04a;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.contactos-overlay p {
+    color: white;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.contactos-section {
+    background: #f8f3e9;
+    padding: 70px 7%;
+}
+
+.contactos-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.contactos-heading span,
+.contactos-whatsapp span {
+    color: #b27a1e;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.contactos-heading h2 {
+    color: #21180e;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.contactos-heading p {
+    color: #62584d;
+    line-height: 1.7;
+}
+
+.contactos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contactos-card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border: 1px solid #e8b04a;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+.contactos-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contactos-card h3 {
+    color: #21180e;
+    margin-bottom: 12px;
+}
+
+.contactos-card p {
+    color: #665c50;
+    line-height: 1.6;
+}
+
+.contactos-whatsapp {
+    margin-top: 60px;
+    background: #21180e;
+    color: white;
+    padding: 45px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contactos-whatsapp h2 {
+    color: #e8b04a;
+    margin: 15px 0;
+}
+
+.contactos-whatsapp p {
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.contactos-whatsapp a {
+    background: #25D366;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contactos-whatsapp a:hover {
+    background: #1da851;
+    transform: translateY(-3px);
+}
+
+.contactos-horario {
+    text-align: center;
+    margin-top: 60px;
+    color: #21180e;
+    line-height: 2;
+}
+
+.contactos-horario h2 {
+    color: #b27a1e;
+    margin-bottom: 15px;
+}
+
+.contactos-footer {
+    background: #15110c;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    line-height: 2;
+}
+
+.contactos-footer h2 {
+    color: #e8b04a;
+    font-family: Georgia, serif;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .contactos-header {
+        justify-content: center;
+    }
+
+    .contactos-nav {
+        justify-content: center;
+    }
+
+    .contactos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contactos-whatsapp {
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .contactos-nav {
+        gap: 15px;
+    }
+
+    .contactos-nav a {
+        font-size: 14px;
+    }
+
+    .contactos-overlay h1 {
+        font-size: 32px;
+    }
+
+    .contactos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contactos-whatsapp {
+        padding: 30px 20px;
+    }
+
+    .contactos-heading h2 {
+        font-size: 26px;
+    }
+}
